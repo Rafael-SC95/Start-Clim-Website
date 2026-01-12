@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>START CLIM - Expertos en Instalación y Mantenimiento</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body { font-family: 'Montserrat', sans-serif; margin: 0; padding: 0; color: #333; background-color: #f8f9fa; line-height: 1.6; }
+        header { background: linear-gradient(135deg, #007bff 0%, #0056b3 100%); background-image: url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80'); background-size: cover; background-position: center; background-blend-mode: overlay; color: white; padding: 50px 20px; text-align: center; position: relative; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+        header h1 { font-size: 2.5em; font-weight: 700; text-transform: uppercase; letter-spacing: 3px; text-shadow: 3px 3px 6px rgba(0,0,0,0.7); margin: 0; display: flex; align-items: center; justify-content: center; border-bottom: 3px solid #ffcc00; padding-bottom: 10px; }
+        .logo { font-size: 1.2em; font-weight: 900; color: #ffcc00; background: rgba(255, 255, 255, 0.2); padding: 10px 15px; border-radius: 50%; margin-right: 15px; text-shadow: none; }
+        .subtitle { font-size: 0.8em; font-weight: 700; }
+        header p { font-size: 1.3em; font-weight: 600; margin: 20px 0 0; opacity: 0.95; text-shadow: 1px 1px 3px rgba(0,0,0,0.5); }
+        nav { background-color: #003d82; padding: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        nav ul { list-style: none; padding: 0; text-align: center; margin: 0; }
+        nav ul li { display: inline; margin: 0 20px; }
+        nav a { color: white; text-decoration: none; font-weight: 600; transition: color 0.3s; }
+        nav a:hover { color: #ffcc00; }
+        section { padding: 60px 20px; max-width: 1200px; margin: 0 auto; animation: fadeIn 1s ease-in; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .hero { background-image: url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80'); background-size: cover; background-position: center; color: white; text-align: center; padding: 120px 20px; position: relative; }
+        .hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.4); }
+        .hero h2, .hero p, .hero a { position: relative; z-index: 1; }
+        .hero h2 { font-size: 2.5em; margin-bottom: 10px; }
+        .hero p { font-size: 1.3em; margin-bottom: 20px; }
+        .hero .offer { background: rgba(255, 204, 0, 0.9); color: #333; padding: 10px 20px; border-radius: 25px; display: inline-block; margin-bottom: 20px; font-weight: 700; animation: pulse 2s infinite; }
+        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.05); } 100% { transform: scale(1); } }
+        .services { display: flex; flex-wrap: wrap; justify-content: space-around; }
+        .service { background: white; padding: 30px; margin: 15px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); width: 30%; min-width: 280px; text-align: center; transition: transform 0.3s, box-shadow 0.3s; }
+        .service:hover { transform: translateY(-10px); box-shadow: 0 10px 25px rgba(0,0,0,0.2); }
+        .service i { font-size: 3em; color: #007bff; margin-bottom: 15px; }
+        .service h3 { margin-bottom: 10px; color: #0056b3; }
+        .counter { text-align: center; margin: 40px 0; }
+        .counter h3 { font-size: 2em; color: #007bff; }
+        .counter span { font-size: 3em; font-weight: 700; color: #ffcc00; }
+        form { max-width: 600px; margin: 0 auto; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        form input, form textarea { width: 100%; padding: 15px; margin: 10px 0; border: 1px solid #ddd; border-radius: 8px; font-family: 'Montserrat', sans-serif; }
+        button, .btn { background: linear-gradient(135deg, #007bff 0%, #0056b3 100%); color: white; padding: 15px 30px; border: none; border-radius: 25px; cursor: pointer; font-weight: 700; transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; display: inline-block; }
+        button:hover, .btn:hover { transform: scale(1.05); box-shadow: 0 5px 15px rgba(0,123,255,0.4); }
+        footer { background: #333; color: white; text-align: center; padding: 30px; }
+        footer a { color: #ffcc00; text-decoration: none; margin: 0 10px; transition: color 0.3s; }
+        footer a:hover { color: white; }
+        @media (max-width: 768px) { .services { flex-direction: column; } .service { width: 100%; } header h1 { font-size: 2.5em; flex-direction: column; } .logo { margin-right: 0; margin-bottom: 10px; } .hero h2 { font-size: 2em; } }
+    </style>
+</head>
+<body>
+    <header>
+        <h1><span class="logo">START CLIM</span> Expertos en instalación, reparación y mantenimiento de Equipos de Clima y Diseños Eléctricos</h1>
+        <p class="subtitle">Inicio | Servicios | Acerca de</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#acerca">Acerca de</a></li>
+        </ul>
+    </nav>
+    <section id="inicio" class="hero">
+        <div class="offer">¡Oferta Especial: 10% Descuento con un Paquete Premium!</div>
+        <h2>Bienvenido a Nuestros Servicios</h2>
+        <p>Atendemos residencias y negocios con soluciones eficientes y seguras.</p>
+    </section>
+    <section id="servicios">
+        <h2>Nuestros Servicios</h2>
+        <div class="services">
+            <div class="service">
+                <i class="fas fa-bolt"></i>
+                <h3>Electricidad</h3>
+                <p>Diagnóstico, Asesoramiento Eléctrico Remoto, Instalaciones Eléctricas, Cálculos y Diseños Eléctricos.</p>
+                <a class="btn" href="https://wa.me/5355071055?text=Solicito%20cotización%20para%20Electricidad">Solicitar Cotización</a>
+            </div>
+            <div class="service">
+                <i class="fas fa-snowflake"></i>
+                <h3>Refrigeración</h3>
+                <p>Mantenimiento de Neveras, Congeladores y Sistemas Comerciales.</p>
+                <a class="btn" href="https://wa.me/5355071055?text=Solicito%20cotización%20para%20Refrigeración">Solicitar Cotización</a>
+            </div>
+            <div class="service">
+                <i class="fas fa-wind"></i>
+                <h3>Clima</h3>
+                <p>Instalación, Mantenimiento y Reparación de Aires Acondicionados.</p>
+                <a class="btn" href="https://wa.me/5355071055?text=Solicito%20cotización%20para%20Clima">Solicitar Cotización</a>
+            </div>
+            <div class="service">
+                <i class="fas fa-shopping-cart"></i>
+                <h3>Tienda</h3>
+                <p>Contamos con productos como Refrigeradores, Neveras y Aires Acondicionado</p>
+                <a class="btn" href="https://chat.whatsapp.com/GGLMbvrHL48GXmDvIC06tf">Solicitar Cotización</a>
+            </div>
+            <div class="service">
+                <i class="fas fa-graduation-cap"></i>
+                <h3>Cursos</h3>
+                <p>Ofrecemos guía, capacitación y asesoramiento de forma remota.</p>
+                <a class="btn" href="https://chat.whatsapp.com/BQWoO8ZdK4uKucJ4l5kDNZ">Solicitar Cotización</a>
+            </div>
+        </div>
+        <div class="counter">
+            <h3>Clientes Satisfechos</h3>
+            <span id="counter">0</span>
+        </div>
+    </section>
+    <section id="acerca">
+        <h2>Acerca de Nosotros</h2>
+        <p>Con más de 5 años de experiencia sirviendo. Nuestro equipo certificado garantiza calidad y seguridad.</p>
+        <p>Certificaciones: Licencia Eléctrica, Seguro de Responsabilidad.</p>
+        <h3>Contacto</h3>
+        <p>Teléfono: +53 55071055</p>
+        <p>Email: startclimsc@gmail.com</p>
+        <form>
+            <input type="text" placeholder="Nombre" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Mensaje" required></textarea>
+            <button type="submit">Enviar Mensaje</button>
+        </form>
+    </section>
+    <footer>
+        <p>&copy; 2023 START CLIM. Todos los derechos reservados.</p>
+        <a href="#">Política de Privacidad</a> | <a href="#">Términos de Servicio</a>
+    </footer>
+    <script>
+        // Contador animado para clientes satisfechos
+        let count = 0;
+        const target = 1500; // Cambia este número por el real
+        const counterElement = document.getElementById('counter');
+        const interval = setInterval(() => {
+            count += 50;
+            counterElement.textContent = count;
+            if (count >= target) clearInterval(interval);
+        }, 50);
+        // JavaScript para formulario
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Mensaje enviado. Te contactaremos pronto.');
+        });
+    </script>
+</body>
+</html>
